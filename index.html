@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+ <html lang="es">
+   <head> 
+    <meta charset="UTF-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <title>Guía de Carreras para Jóvenes en Tucumán</title>
+
+<style>
+  .contenedor-carreras {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: start;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .tarjeta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    height: 150px;
+
+    /* 🔥 AGREGADO PARA IMAGEN DE FONDO */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-color: #000000; /* 🔥 Si no hay imagen, fondo negro */
+
+    color: white;
+
+    border: 3px solid #000;
+    border-radius: 10px;
+    padding: 20px;
+    text-decoration: none;
+    text-align: center;
+    box-sizing: border-box;
+
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease,
+      border-color 0.3s ease;
+  }
+
+  .tarjeta:hover {
+    transform: scale(1.05);
+    border-color: #007bff;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+  }
+
+  .tarjeta h3 {
+    margin: 0 0 10px 0;
+    text-shadow: 0 0 5px black; /* 🔥 Para que se lea con imagen */
+  }
+</style>
+
+ 
+ <style>   
+
+
+
+
+
+
+
+
+
+
+  /* LINKS */
+  a {
+    display: inline-block !important;
+    transition: transform 0.3s ease, color 0.3s ease !important;
+    color: rgb(40, 60, 230)color normal 
+  }
+
+  a:hover {
+    transform: scale(1.2) !important;
+    color: red !important; /* color cuando pasás el mouse */
+  }
+
+  /* BOTONES */
+  button {
+    display: inline-block !important;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease !important;
+    background: black;   /* color normal */
+    color: rgb(40, 60, 238);        /* texto normal */
+  }
+
+  button:hover {
+    transform: scale(1.15) !important;
+    background: red !important;  /* fondo rojo */
+    color: white !important;     /* texto blanco */
+  }
+</style>
+
+
+  <style>
+  /* Animación para links */
+  a {
+    display: inline-block !important;
+    transition: transform 0.3s ease !important;
+  }
+
+  a:hover {
+    transform: scale(1.2) !important;
+  }
+
+  /* Animación para botones */
+  button {
+    display: inline-block !important;
+    transition: transform 0.3s ease !important;
+  }
+
+  button:hover {
+    transform: scale(1.15) !important;
+  }
+</style>
+
+
+
+
+
+  <!-- CONTENEDOR DE BOTONES -->
+<div style="
+  position:fixed;
+  right:20px;
+  bottom:40px;
+  display:flex;
+  gap:10px;
+  z-index:999;
+">
+  
+  <!-- BOTÓN SUBIR -->
+  <button onclick="subirSuave()"
+    style="
+      padding:12px 18px;
+      background:rgb(40, 60, 238);
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    ">
+    ↑
+  </button>
+
+  <!-- BOTÓN BAJAR -->
+  <button onclick="bajarSuave()"
+    style="
+      padding:12px 18px;
+      background:rgb(40, 60, 238);
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    ">
+    ↓
+  </button>
+
+</div>
+
+<script>
+  function subirSuave() {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+
+  function bajarSuave() {
+    window.scrollBy({
+      top: 500,
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+  
+ 
+  <link rel="icon" type="image/png" sizes="32x32" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1L01av9rYwGKV-eVUZ5M8G8UG9LtEg_ZzLw&s">
+<link rel="shortcut icon" href="ruta/de/tu/imagen.png">
+
+
+
+  <style>
+ 
+
+
+     body { 
+  background-color: #000000; 
+}
+
+body {
+  color: white;   /* Cambiá white por el color que quieras */
+}
+
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background-color:#fcf9f9da; color: rgb(4, 2, 170); padding: 1em; text-align: center; }
+    nav { background: #ffffff; padding: 0.5em; }
+    nav a { color: rgb(255, 2, 2), 3, 3; margin: 0 1em; text-decoration: none; }
+    section { padding: 2em; }
+    footer { background: #fcf9f9da; color: rgba(15, 11, 202, 0.877); text-align: center; padding: 1em; }
+    .carrera { border: 1px solid #250ac4; padding: 1em; margin-bottom: 1em; }
+
+   
+  </style>
+</head>
+<body>
+
+
+
+
+  <header>
+
+
+<style>
+    .typing {
+      width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 3px solid black;
+      animation: escribir 3s steps(30) forwards;
+      font-size: 32px; /* podés cambiar el tamaño */
+      font-weight: bold;
+      margin: 20px;
+    }
+
+    @keyframes escribir {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TÍTULO ANIMADO -->
+  <h1 class="typing">CARRERAS UNIVERSITARIAS TUCUMÁN</h1>
+
+</body>
+
+
+
+    
+    <p>Para jóvenes que terminan el secundario y están decidiendo su futuro</p>
+  </header>
+  <nav>
+    <a href="#carreras">Carreras más elegidas</a>
+    <a href="#universidades">Universidades</a>
+    <a href="#consejos">Consejos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+
+<!-- 🔥 FRASE ANIMADA -->
+<h2 class="frase-animada">Carreras Más Elegidas</h2>
+
+<style>
+  /* 🔥 FUENTE LLAMATIVA (Bebas Neue) */
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+  .frase-animada {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 55px;
+    color: black;                       /* texto negro */
+
+    -webkit-text-stroke: 2px red;       /* borde rojo */
+   
+
+    text-shadow: 0 0 15px rgba(255, 0, 0, 0.6); /* brillo rojo suave */
+
+    opacity: 0;                         /* arranca invisible */
+    transform: translateY(-25px);       /* arranca desde arriba */
+    animation: entrar 1.4s ease forwards;
+  }
+
+  /* 🔥 ANIMACIÓN DE ENTRADA */
+  @keyframes entrar {
+    0% {
+      opacity: 0;
+      transform: translateY(-25px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+<div class="contenedor-carreras">
+
+
+  <a class="tarjeta" href="carreras/arquitectura.html"
+   style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQdW8bQck-mQaBI6xy9OgXIa5TAJRsceJv1Q&s');">
+  <h3>Arquitectura</h3>
+</a>
+
+
+  
+
+  
+    <a class="tarjeta" href="carreras/medicina.html"
+   style="background-image: url('https://www.udep.edu.pe/admision/lima/wp-content/uploads/2018/01/medicina1.jpg');">
+  <h3>Medicina</h3>
+</a>
+
+    
+    <a class="tarjeta" href="carreras/derecho.html"
+   style="background-image: url('https://www.ui1.es/sites/default/files/blog/images/derecho_a.jpg');">
+  <h3>Derecho</h3>
+</a>
+
+
+
+   <a class="tarjeta" href="carreras/ciencias economicas.html"
+   style="background-image: url('https://cdn.diariocastellanos.com.ar/wp-content/uploads/2025/06/02014009/ECONOMIA-01.jpg');">
+  <h3>Ciencias Economicas</h3>
+</a>
+
+
+    <a class="tarjeta" href="carreras/psicologia.html"
+   style="background-image: url('https://psiceduapt.wordpress.com/wp-content/uploads/2019/04/psicologia-educativa_opt.jpg');">
+  <h3>Pisicologia</h3>
+</a>
+
+
+    <a class="tarjeta" href="carreras/enfermeria.html"
+   style="background-image: url('https://campusjalpa.uaz.edu.mx/wp-content/uploads/2021/08/acerca_de.jpg');">
+  <h3>Enfermeria</h3>
+</a>
+
+    <a class="tarjeta" href="carreras/ingenieria civil.html"
+   style="background-image: url('https://micarrerauniversitaria.com/wp-content/uploads/2018/01/construction.jpg');">
+  <h3>ingenieria civik</h3>
+</a>
+
+    <a class="tarjeta" href="carreras/administrasion de empresas.html"
+   style="background-image: url('https://www.anahuac.mx/blog/sites/default/files/articles/1_8.jpg');">
+  <h3>Administración de Empresas</h3>
+</a>
+
+
+    <a class="tarjeta" href="carreras/agronomia.html"
+   style="background-image: url('https://estudiaenagronomia.agro.unlpam.edu.ar/images/usointerno/Foto-2-MAA.jpg');">
+  <h3>Agronomía</h3>
+</a>
+
+
+<a class="tarjeta" href="carreras/tecnico en informatica.html"
+   style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq3BTCv3JWwBNhGMDDQOCgV5lXvH2M3qyIFw&s');">
+  <h3>Tecnico en Informatica</h3>
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+  <section id="universidades">
+    <h2>Universidades en Tucumán</h2>
+    <h3>Universidad Nacional de Tucumán (UNT)</h3>
+    <p>Universidad pública, con 13 facultades. Algunas carreras: Medicina, Bioquímica, Ingeniería, Psicología, Derecho. :contentReference[oaicite:16]{index=16}</p>
+    <h3>UTN – Facultad Regional Tucumán</h3>
+    <p>Ofrece varias ingenierías: Civil, Eléctrica, Electrónica, Mecánica, Sistemas. :contentReference[oaicite:17]{index=17}</p>
+    <h3>UNSTA</h3>
+    <p>Universidad privada. Facultades de Ingeniería, Derecho, Economía, Salud y Humanidades. :contentReference[oaicite:18]{index=18}</p>
+  </section>
+
+  <section id="consejos">
+    <h2>Consejos para elegir tu carrera</h2>
+    <ul>
+      <li>Haz un test vocacional para descubrir tus intereses.</li>
+      <li>Visita las universidades para conocer sus sedes y ambientes.</li>
+      <li>Habla con estudiantes que ya cursan para saber cómo es realmente la carrera.</li>
+      <li>Consulta los planes de estudios para ver si te gustan las materias.</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto y Recursos</h2>
+    <p>Visita los sitios oficiales:</p>
+    <ul>
+      <li><a href="https://www.unt.edu.ar" target="_blank">Universidad Nacional de Tucumán (UNT)</a></li>
+      <li><a href="https://frt.utn.edu.ar" target="_blank">UTN Facultad Regional Tucumán</a></li>
+      <li><a href="https://www.unsta.edu.ar" target="_blank">UNSTA</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Guía creada para estudiantes de Tucumán &copy; 2025</p>
+    <p>Barrionuevo Ivan,
+      Contreras Benjamin
+    </p>
+    <p>Escuela Tecnica N°1 de Monteros</p>
+  </footer>
+</body>
+</html>

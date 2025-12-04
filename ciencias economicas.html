@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciencias Económicas - Guía de Carreras en Tucumán</title>
+
+<!-- CONTENEDOR DE BOTONES -->
+<div style="
+  position:fixed;
+  right:20px;
+  bottom:40px;
+  display:flex;
+  gap:10px;
+  z-index:999;
+">
+  
+  <!-- BOTÓN SUBIR -->
+  <button onclick="subirSuave()"
+    style="
+      padding:12px 18px;
+      background:rgb(40, 60, 238);
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    ">
+    ↑
+  </button>
+
+  <!-- BOTÓN BAJAR -->
+  <button onclick="bajarSuave()"
+    style="
+      padding:12px 18px;
+      background:rgb(40, 60, 238);
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    ">
+    ↓
+  </button>
+
+</div>
+
+<script>
+  function subirSuave() {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+
+  function bajarSuave() {
+    window.scrollBy({
+      top: 500,
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+
+  <style>
+    body { font-family: Arial; margin: 0; padding: 20px; background: #f8f8f8;}
+    header { background: #fcf9f9da; color: rgb(50, 15, 245); padding: 1em; }
+    a { text-decoration: none; }
+    section { background: #fcf9f9da; padding: 2em; margin-top: 1em; border-radius: 5px; }
+
+    body {
+  color: black;
+}
+
+
+     body {
+  color: #000000;   /* Cambiá white por el color que quieras */
+}
+
+body { 
+  background-color: #000000; 
+}
+    
+  </style>
+</head>
+
+<body>
+
+    <header>
+  <h1>ciencias economicas</h1>
+  <a href="../carreras.html">
+    <button 
+  style="
+    padding: 8px 15px; 
+    border: none; 
+    background:#220bf0; 
+    color:white; 
+    border-radius:5px; 
+    cursor:pointer;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+  "
+>
+  ← Volver a Carreras
+</button>
+</header>
+
+
+  <section>
+    <h2>Descripción general</h2>
+    <p>
+      Las carreras de Ciencias Económicas forman profesionales capacitados en
+      administración, contabilidad, economía y gestión empresarial.
+    </p>
+  </section>
+
+  <section>
+    <h2>Duración</h2>
+    <p>Entre 4 y 5 años según la orientación.</p>
+  </section>
+
+  <section>
+    <h2>¿Dónde estudiar en Tucumán?</h2>
+    <ul>
+      <li><strong>UNT</strong> — Facultad de Ciencias Económicas</li>
+      <li><strong>UNSTA</strong> — Facultad de Economía y Administración</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Salida laboral</h2>
+    <ul>
+      <li>Administración de empresas</li>
+      <li>Contaduría</li>
+      <li>Gestión financiera</li>
+      <li>Consultoría</li>
+      <li>Emprendimientos</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Materias destacadas</h2>
+    <ul>
+      <li>Macroeconomía</li>
+      <li>Administración</li>
+      <li>Contabilidad</li>
+      <li>Finanzas</li>
+      <li>Marketing</li>
+    </ul>
+  </section>
+
+</body>
+</html>

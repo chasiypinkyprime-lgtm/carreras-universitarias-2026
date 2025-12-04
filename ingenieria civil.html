@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingeniería Civil - Guía de Carreras en Tucumán</title>
+
+<!-- CONTENEDOR DE BOTONES -->
+<div style="
+  position:fixed;
+  right:20px;
+  bottom:40px;
+  display:flex;
+  gap:10px;
+  z-index:999;
+">
+  
+  <!-- BOTÓN SUBIR -->
+  <button onclick="subirSuave()"
+    style="
+      padding:12px 18px;
+      background:rgb(40, 60, 238);
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    ">
+    ↑
+  </button>
+
+  <!-- BOTÓN BAJAR -->
+  <button onclick="bajarSuave()"
+    style="
+      padding:12px 18px;
+      background:rgb(40, 60, 238);
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    ">
+    ↓
+  </button>
+
+</div>
+
+<script>
+  function subirSuave() {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+
+  function bajarSuave() {
+    window.scrollBy({
+      top: 500,
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+
+  <style>
+    body { font-family: Arial; margin: 0; padding: 20px; background: #f8f8f8;}
+    header { background: #fcf9f9da; color: rgb(51, 15, 214); padding: 1em; }
+    a { color: #000000; font-weight: bold; }
+    section { background: #fcf9f9da; padding: 2em; margin-top: 1em; border-radius: 5px; }
+
+    body {
+  color: #000000;   /* Cambiá white por el color que quieras */
+}
+
+body { 
+  background-color: #000000; 
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ingeniería Civil</h1>
+    <a href="../carreras.html">
+      <button 
+  style="
+    padding: 8px 15px; 
+    border: none; 
+    background:#220bf0; 
+    color:white; 
+    border-radius:5px; 
+    cursor:pointer;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+  "
+>
+  ← Volver a Carreras
+</button>
+    </a>
+  </header>
+
+  <section>
+    <h2>Descripción general</h2>
+    <p>
+      Forma profesionales capaces de planificar, proyectar y supervisar obras de construcción, infraestructura y transporte. Muy demandada en el sector público y privado.
+    </p>
+  </section>
+
+  <section>
+    <h2>Duración</h2>
+    <p>5 a 6 años.</p>
+  </section>
+
+  <section>
+    <h2>¿Dónde estudiar en Tucumán?</h2>
+    <ul>
+      <li><strong>Universidad Nacional de Tucumán (UNT)</strong> — Facultad de Ingeniería</li>
+      <li><strong>Universidad Tecnológica Nacional (UTN)</strong> — Facultad Tucumán</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Salida laboral</h2>
+    <ul>
+      <li>Obras de infraestructura</li>
+      <li>Construcción de edificios y puentes</li>
+      <li>Consultoría y diseño de proyectos</li>
+      <li>Supervisión y gestión de obras</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Plan de estudios (resumen)</h2>
+    <ul>
+      <li>Matemática y física</li>
+      <li>Topografía y dibujo técnico</li>
+      <li>Materiales de construcción</li>
+      <li>Hidráulica y geotecnia</li>
+      <li>Gestión de proyectos</li>
+      <li>Prácticas profesionales</li>
+    </ul>
+  </section>
+</body>
+</html>
